@@ -1,0 +1,15 @@
+{
+  "world": "manga-page",
+  "seed": "seed:5162d057a24ef8fb",
+  "source": "DESIGN.md",
+  "motion": {
+    "listen": "focus lines breathe ±5% over 1300 ms, linear loop",
+    "act": "speed lines drift over 2600 ms",
+    "music": "three sound waves shift phase over 2600 ms",
+    "still": "ANIMATOR_DURATION_SCALE=0, economy mode or 'Анимации состояний' off → no animation"
+  },
+  "states": {"CALM": "caption", "LISTEN": "speech + focus lines", "THINK": "thought + screentone", "ACT": "thought + speed lines",
+             "SPEAK": "speech", "DONE": "speech", "ERROR": "burst, red lettering", "OFFLINE": "whisper + partial tone",
+             "MUSIC": "speech + sound waves", "SLEEP": "whisper + dense tone (23:00–07:00 at night printing)"},
+  "fonts": {"Dela Gothic One": "OFL, assets/sofi-fonts", "Pangolin": "OFL, assets/sofi-fonts"}
+}

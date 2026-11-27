@@ -1,0 +1,23 @@
+# build outputs and large binaries (GitHub limit 100 MB per file)
+*.apk
+*.aar
+*.jks
+*.keystore
+work/
+tools/
+assets/
+__pycache__/
+*.pyc
+# impeccable runtime files
+.impeccable/questions/
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/seeds/
+.impeccable/answer.txt
+.impeccable/direction-payload.json
+.impeccable/brief-body.md
+.impeccable/roll.json
+.claude/settings.local.json
+
+# shelved dev-bridge logs and screenshots (may contain device logs)
+.sofi-devbridge/

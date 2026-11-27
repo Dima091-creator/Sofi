@@ -1,0 +1,7 @@
+<resources>
+    <string name="jna_library_appname">JNA bindings</string>
+    <string name="yandex_access_name">Софи · поиск музыки</string>
+    <string name="yandex_access_description">Выбирает подходящий трек в открытых результатах Яндекс Музыки после команды пользователя.</string>
+    <string name="navigation_name">Софи · управление телефоном</string>
+    <string name="navigation_description">Выполняет голосовые команды навигации Android и запрашивает системный снимок экрана. Содержимое окон не читается.</string>
+</resources>

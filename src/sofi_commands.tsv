@@ -1,0 +1,49 @@
+# action<TAB>phrase groups separated by |. Groups separated by ; are combined in order.
+PLAY	qo'shiq|ashula|musiqa|muzika|muzikani|musiqani|qo'shiqni|ashulani;qo'y|qo'ying|qo'yib ber|qo'yib bering|yoq|yoqing|yoqib ber|eshittir|eshittiring
+PLAY	включи|включите|поставь|поставьте|запусти|проиграй;музыку|песню|трек|музыку в яндексе|что-нибудь из музыки
+PLAY	play|start|put on;music|some music|a song|a track|a tune|the music|music on yandex
+PLAY	k o shiqi o u i|qoshiq qoy|қўшиқ қўй|қўшиқ қўйиб бер|go'shiq qo'y|ashula qo'yvor|musiqa qo'yvor
+RESUME	продолжи|продолжите|возобнови|возобновите;музыку|воспроизведение|песню|трек
+RESUME	resume|continue;music|playback|the song|the track
+RESUME	musiqa|muzika|qo'shiq|ashula|musiqani|muzikani|qo'shiqni;davom ettir|davom ettiring|davom qildir
+PAUSE	поставь на паузу|поставьте на паузу|приостанови|приостановите;музыку|трек|песню|воспроизведение
+PAUSE	pause;music|the music|the song|the track|playback
+PAUSE	musiqa|muzika|musiqani|muzikani|ashula|qo'shiq|qo'shiqni;pauza qil|pause qil|pauzaga qo'y|pauzaga qo'ying
+PAUSE	пауза|pause|music pause|музыку на паузу
+STOP	останови|остановите|выключи|выключите;музыку|песню|трек|воспроизведение
+STOP	stop|turn off;music|the music|the song|the track|playback
+STOP	musiqa|muzika|musiqani|muzikani|ashula|qo'shiq|qo'shiqni;to'xtat|to'xtating|o'chir|o'chiring
+NEXT	следующий|включи следующий|поставь следующий;трек|qo'shiq
+NEXT	следующая|включи следующую|поставь следующую;песня
+NEXT	следующая песня|следующую песню|следующий трек|следующую|дальше по музыке
+NEXT	next|play next|play the next|skip to the next;song|track|tune
+NEXT	keyingi|navbatdagi;qo'shiq|musiqa|ashula|trek;qo'y|qo'ying|qoy|yoq
+NEXT	keyingi qo'shiq|keyingi trek|keyingisini qo'y|skip track|skip this song|next song
+PREVIOUS	предыдущий|включи предыдущий|поставь предыдущий;трек
+PREVIOUS	предыдущая песня|включи предыдущую песню|поставь предыдущую песню|предыдущую
+PREVIOUS	previous|play previous|play the previous;song|track
+PREVIOUS	oldingi|avvalgi;qo'shiq|musiqa|ashula|trek;qo'y|qo'ying|qoy|yoq
+PREVIOUS	oldingi qo'shiq|oldingi trek|avvalgisini qo'y
+RESTART	повтори песню|песня сначала|запусти трек сначала|трек с начала|включи эту песню с начала|restart this song|restart this track|start the song over|start the track over|qo'shiqni boshidan qo'y|musiqani boshidan qo'y|ashulani boshidan qo'y
+RANDOM	включи|поставь|запусти|выбери;случайную песню|случайный трек|что-нибудь случайное из музыки
+RANDOM	play|pick|choose;a random song|a random track|random music
+RANDOM	random|tasodifiy;musiqa|qo'shiq|ashula;qo'y|qo'ying|yoq|yoqing
+RANDOM	случайная песня|random musiqa qoy
+WAVE	включи мою волну|запусти мою волну|открой мою волну|моя волна|play my wave|start my wave|my wave qo'y|mening to'lqinimni yoq|mening to'lqinimni qo'y
+SHUFFLE	включи перемешивание|перемешай очередь|перемешай музыку|shuffle music|shuffle the queue|turn on shuffle|qo'shiqlarni aralashtir|musiqani aralashtir
+REPEAT	включи повтор|поставь на повтор|повторяй эту песню|повтори этот трек по кругу|repeat this song|loop this song|turn on repeat|qo'shiqni takrorla|takrorlashni yoq
+LIKE	поставь лайк этой песне|лайкни песню|мне нравится эта песня|поставь лайк|like this song|like this track|give this song a like|bu qo'shiqqa layk bos|bu qo'shiq menga yoqdi
+DISLIKE	поставь дизлайк|мне не нравится эта песня|dislike this song|dislike this track|bu qo'shiq menga yoqmadi|bu qo'shiqqa dizlayk bos
+FAVORITE	эту добавь в любимое|добавь эту песню в любимое|добавь этот трек в коллекцию|сохрани трек в любимое|save this song to favorites|add this song to favorites|bu qo'shiqni sevimlilarga qo'sh|shu qo'shiqni saqla
+COLLECTION	открой коллекцию музыки|покажи мои любимые треки|открой любимые треки|музыкальная коллекция|open my music collection|show my liked songs|open liked songs|sevimli qo'shiqlarni och|musiqa kolleksiyasini och
+HISTORY	открой историю музыки|покажи историю прослушивания|история музыки|show listening history|open listening history|musiqa tarixini ko'rsat|eshitish tarixini och
+CURRENT	что сейчас играет|какая песня играет|какой трек играет|кто сейчас поет|назови текущий трек|what is playing|what song is playing|what track is playing|who is singing|hozir nima chalyapti|qaysi qo'shiq chalyapti|nima qo'shiq ketyapti|kim kuylayapti
+REMAINING	сколько осталось до конца песни|сколько осталось до конца трека|сколько еще будет играть эта песня|how much time is left in the song|time remaining in this track|qo'shiq tugashiga qancha qoldi|musiqa tugashiga qancha qoldi
+UP_NEXT	что будет следующим|какая песня следующая|какой следующий трек|what is up next|what song is next|what track is next|keyingi qo'shiq qaysi|keyin qaysi qo'shiq chalinadi
+QUEUE	покажи очередь музыки|очередь воспроизведения|покажи очередь треков|show music queue|show the queue|show the play queue|musiqa navbatini ko'rsat|qo'shiqlar navbatini ko'rsat
+FAVORITE_STATUS	эта песня в избранном|этот трек в любимом|добавлена ли эта песня в избранное|is this song liked|is this track in my favorites|bu qo'shiq sevimlilardami
+PLAYLIST_INFO	какой сейчас плейлист|как называется текущий плейлист|из какого плейлиста эта песня|what playlist is this|what is the current playlist|hozir qaysi pleylist chalyapti
+OTHER	нет другую|нет другой трек|другую песню|no another song|another track|yo'q boshqa qo'shiq|boshqasini qo'y
+VOLUME_MAX	ovozni на максимум|громкость на максимум|звук на максимум|maximum volume|max volume|ovozni maksimumga qo'y|ovozni oxirigacha ko'tar
+NIGHT	ночная громкость|включи ночную громкость|night volume|set night volume|tungi ovoz|tungi ovozni yoq
+SLEEP_CANCEL	отмени таймер сна|отмени таймер музыки|cancel music sleep timer|cancel sleep timer|musiqa taymerini bekor qil

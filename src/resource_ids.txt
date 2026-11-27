@@ -1,0 +1,5 @@
+dev.jarvis.sofi18:drawable/ic_mic = 0x7f010000
+dev.jarvis.sofi18:string/jna_library_appname = 0x7f020000
+dev.jarvis.sofi18:string/yandex_access_name = 0x7f020001
+dev.jarvis.sofi18:string/yandex_access_description = 0x7f020002
+dev.jarvis.sofi18:xml/yandex_player_access = 0x7f030000
